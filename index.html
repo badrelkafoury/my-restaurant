@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Restaurant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #eef1f4;
+      color: #333333;
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    header {
+      background-color: #2c3e50;
+      padding: 15px 20px;
+      text-align: center;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 0 10px;
+    }
+
+    .hero {
+      background-color: #3d566e;
+      color: white;
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin: 0 0 10px 0;
+    }
+
+    .hero p {
+      margin: 0 0 25px 0;
+      font-size: 18px;
+    }
+
+    .button {
+      display: inline-block;
+      background-color: white;
+      color: #2c3e50;
+      padding: 10px 24px;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      color: #2c3e50;
+      text-align: center;
+    }
+
+    .menu {
+      list-style: none;
+      padding: 0;
+    }
+
+    .menu li {
+      display: flex;
+      justify-content: space-between;
+      background-color: white;
+      padding: 12px 15px;
+      margin-bottom: 8px;
+      border-left: 4px solid #2c3e50;
+    }
+
+    .card {
+      background-color: white;
+      padding: 25px;
+      border: 1px solid #cccccc;
+      border-radius: 8px;
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      border: 1px solid #aaaaaa;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 12px;
+      background-color: #2c3e50;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #1a252f;
+    }
+
+    footer {
+      background-color: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#menu">Menu</a>
+    <a href="#book">Book Table</a>
+    <a href="#hours">Opening Hours</a>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>My Restaurant</h1>
+      <p>Welcome! Book your table easily</p>
+      <a class="button" href="#book">Book a Table</a>
+    </div>
+
+    <section id="menu">
+      <h2>Our Menu</h2>
+      <ul class="menu">
+        <li><span>Grilled Chicken</span><span>120 EGP</span></li>
+        <li><span>Beef Kofta</span><span>150 EGP</span></li>
+        <li><span>Mixed Grill</span><span>220 EGP</span></li>
+        <li><span>Fresh Garden Salad</span><span>60 EGP</span></li>
+        <li><span>Om Ali</span><span>55 EGP</span></li>
+      </ul>
+    </section>
+
+    <section id="book">
+      <div class="card">
+        <h2>Table Reservation</h2>
+        <form>
+          <label for="name">Your Name:</label>
+          <input id="name" type="text" placeholder="Enter your name" required>
+
+          <label for="phone">Phone Number:</label>
+          <input id="phone" type="tel" placeholder="01012345678" required>
+
+          <label for="date">Date:</label>
+          <input id="date" type="date" required>
+
+          <label for="time">Time:</label>
+          <select id="time">
+            <option>6:00 PM</option>
+            <option>7:00 PM</option>
+            <option>8:00 PM</option>
+            <option>9:00 PM</option>
+          </select>
+
+          <label for="people">Number of People:</label>
+          <select id="people">
+            <option>1 Person</option>
+            <option>2 People</option>
+            <option>4 People</option>
+            <option>6 People</option>
+          </select>
+
+          <button type="submit">Book Now</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="hours">
+    <p>Open daily from 12:00 PM to 11:00 PM</p>
+    <p>Address: 15 Main Street | Phone: 010-1234-5678</p>
+  </footer>
+
+</body>
+</html>
